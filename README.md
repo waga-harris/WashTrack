@@ -33,7 +33,7 @@ When you're ready, run:
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+This command transfers the starter code into the app-example folder and creates an empty app folder for your new development work.This command transfers the starter code into the app-example folder and creates an empty app folder for your new development work.
 
 ### Other setup steps
 
